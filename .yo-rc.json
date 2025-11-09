@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "kmc-mt",
+    "libraryId": "882e0ad7-f23c-44c4-8654-e62cb56c6e5d",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "kmc-mt",
+    "solutionShortDescription": "kmc-mt description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

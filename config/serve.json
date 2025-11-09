@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://frcidevtest.sharepoint.com/sites/pdf-viewer",
+      "customActions": {
+        "69502d84-c047-492e-8ac8-49a80d771ff4": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "header": {
+      "pageUrl": "https://frcidevtest.sharepoint.com/sites/pdf-viewer",
+      "customActions": {
+        "69502d84-c047-492e-8ac8-49a80d771ff4": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}
